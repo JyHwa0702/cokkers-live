@@ -1,0 +1,25 @@
+{
+  "name": "COKKERS (콕커스) - 배드민턴에 진심인 사람들",
+  "short_name": "COKKERS",
+  "description": "배드민턴 클럽, 번개 모임, 실시간 경기 대진표, 사람을 연결하는 스포츠 플랫폼",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B0B0F",
+  "theme_color": "#0B0B0F",
+  "icons": [
+    {
+      "src": "./app-icon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

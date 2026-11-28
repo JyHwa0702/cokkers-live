@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="116" fill="#0B0B0F"/>
+  <!-- Upper-left and lower-right sport lime accents -->
+  <path d="M0 155L135 0H210L0 235V155Z" fill="#C6FF3D"/>
+  <path d="M512 350L330 512H512V350Z" fill="#C6FF3D"/>
+  <!-- Dynamic rally arc -->
+  <path d="M292 162C184 166 86 226 76 286C68 338 154 354 276 312" stroke="#C6FF3D" stroke-width="26" stroke-linecap="round"/>
+  <!-- Shuttlecock cork -->
+  <path d="M290 218C272 236 272 264 290 282C308 300 336 300 354 282L290 218Z" fill="#FFFFFF"/>
+  <!-- Shuttlecock feathers -->
+  <path d="M312 192L346 92C350 80 366 80 369 92L340 202L312 192Z" fill="#FFFFFF"/>
+  <path d="M338 206L398 112C404 102 418 107 416 119L362 222L338 206Z" fill="#FFFFFF"/>
+  <path d="M358 228L438 150C446 142 459 151 452 161L378 246L358 228Z" fill="#FFFFFF"/>
+  <path d="M370 254L456 204C466 198 475 211 466 219L380 274L370 254Z" fill="#FFFFFF"/>
+  <!-- COKKERS wordmark -->
+  <text x="256" y="422" text-anchor="middle" fill="#FFFFFF" font-family="Montserrat, Arial, sans-serif" font-weight="900" font-style="italic" font-size="68" letter-spacing="-2">COKKERS</text>
+</svg>
