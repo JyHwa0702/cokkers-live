@@ -1,4 +1,4 @@
-const CACHE_NAME = 'cokkers-pwa-v3';
+const CACHE_NAME = 'cokkers-pwa-v4';
 const PRECACHE_URLS = [
   './',
   './index.html',
@@ -26,8 +26,19 @@ self.addEventListener('activate', (event) => {
   self.clients.claim();
 });
 
+self.addEventListener('message', (event) => {
+  if (event.data && event.data.type === 'SKIP_WAITING') {
+    self.skipWaiting();
+  }
+});
+
 self.addEventListener('fetch', (event) => {
   if (event.request.method !== 'GET') return;
+  // version.json은 절대 캐시하지 않고 항상 서버에서 최신 배포 버전을 확인
+  if (event.request.url.includes('version.json')) {
+    event.respondWith(fetch(event.request, { cache: 'no-store' }));
+    return;
+  }
   event.respondWith(
     fetch(event.request)
       .then((res) => {
