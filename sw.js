@@ -1,4 +1,4 @@
-const CACHE_NAME = 'cokkers-pwa-v9';
+const CACHE_NAME = 'cokkers-pwa-v10';
 const PRECACHE_URLS = [
   './',
   './index.html',
