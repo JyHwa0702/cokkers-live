@@ -1,4 +1,6 @@
-const CACHE_NAME = 'cokkers-pwa-v14';
+const SCOPE = new URL(self.registration.scope);
+const CACHE_PREFIX = `cokkers-pwa:${SCOPE.pathname}:`;
+const CACHE_NAME = CACHE_PREFIX + 'v17';
 const PRECACHE_URLS = [
   './',
   './index.html',
@@ -20,7 +22,7 @@ self.addEventListener('install', (event) => {
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys().then((keys) =>
-      Promise.all(keys.filter((k) => k !== CACHE_NAME).map((k) => caches.delete(k)))
+      Promise.all(keys.filter((k) => k.startsWith(CACHE_PREFIX) && k !== CACHE_NAME).map((k) => caches.delete(k)))
     )
   );
   self.clients.claim();
@@ -34,6 +36,9 @@ self.addEventListener('message', (event) => {
 
 self.addEventListener('fetch', (event) => {
   if (event.request.method !== 'GET') return;
+  const url = new URL(event.request.url);
+  if (url.origin !== SCOPE.origin || !url.pathname.startsWith(SCOPE.pathname)) return;
+  if (url.pathname.slice(SCOPE.pathname.length).startsWith('dev/')) return;
   // version.json은 절대 캐시하지 않고 항상 서버에서 최신 배포 버전을 확인
   if (event.request.url.includes('version.json')) {
     event.respondWith(fetch(event.request, { cache: 'no-store' }));
@@ -46,6 +51,6 @@ self.addEventListener('fetch', (event) => {
         caches.open(CACHE_NAME).then((cache) => cache.put(event.request, clone)).catch(() => {});
         return res;
       })
-      .catch(() => caches.match(event.request))
+      .catch(async () => (await (await caches.open(CACHE_NAME)).match(event.request)) || Response.error())
   );
 });
