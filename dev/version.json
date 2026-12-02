@@ -1,8 +1,8 @@
 {
-  "version": "2.2.37",
-  "buildId": "dev-59951d5-20261202013725",
-  "sourceTree": "f41c861500ab89c579d02a7d923a3a89bcd444e6",
+  "version": "2.2.38",
+  "buildId": "dev-efc4adb-20261202014144",
+  "sourceTree": "f6abf080e6dcfdbb147c35be3cf513627265ff6a",
   "channel": "dev",
-  "commit": "59951d5",
-  "builtAt": "2026-12-02T01:37:25Z"
+  "commit": "efc4adb",
+  "builtAt": "2026-12-02T01:41:44Z"
 }
