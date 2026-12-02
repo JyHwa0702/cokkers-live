@@ -1,6 +1,6 @@
 const SCOPE = new URL(self.registration.scope);
 const CACHE_PREFIX = `cokkers-pwa:${SCOPE.pathname}:`;
-const CACHE_NAME = CACHE_PREFIX + 'v223';
+const CACHE_NAME = CACHE_PREFIX + 'v224';
 const PRECACHE_URLS = [
   './',
   './index.html',
