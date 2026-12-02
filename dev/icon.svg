@@ -1,32 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
-  <defs>
-    <linearGradient id="bgGrad" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#262B36"/>
-      <stop offset="45%" stop-color="#10131A"/>
-      <stop offset="100%" stop-color="#07090D"/>
-    </linearGradient>
-    <linearGradient id="neonSwoosh" x1="60" y1="460" x2="490" y2="310" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#7AB800" stop-opacity="0.2"/>
-      <stop offset="55%" stop-color="#C6FF3D" stop-opacity="0.95"/>
-      <stop offset="100%" stop-color="#E4FF8A" stop-opacity="1"/>
-    </linearGradient>
-  </defs>
-  <!-- Glossy Dark Squircle Background -->
-  <rect width="512" height="512" rx="116" fill="url(#bgGrad)"/>
-  <rect x="6" y="6" width="500" height="500" rx="110" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="4"/>
-  <!-- Bottom Neon Lime Glow Swoosh -->
-  <path d="M52 448C170 390 340 345 486 292L486 385C350 426 196 462 78 476Z" fill="url(#neonSwoosh)" opacity="0.35"/>
-  <path d="M58 446C184 388 344 344 484 294" stroke="url(#neonSwoosh)" stroke-width="10" stroke-linecap="round"/>
-  <!-- Twin Neon Lime Speed Trail Arcs above COKKERS -->
-  <path d="M150 214C225 196 308 192 366 198" stroke="#C6FF3D" stroke-width="10" stroke-linecap="round"/>
-  <path d="M188 228C250 216 314 214 364 218" stroke="#C6FF3D" stroke-width="8" stroke-linecap="round"/>
-  <!-- Shuttlecock Feathers (White outline) & Neon Lime Cork (pointing right) -->
-  <g transform="translate(366, 178) rotate(14)">
-    <path d="M0 14 C10 2, 28 2, 34 12 L10 24 Z" fill="#0B0B0F" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round"/>
-    <path d="M2 25 C14 17, 30 19, 36 27 L10 34 Z" fill="#0B0B0F" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round"/>
-    <path d="M0 36 C12 32, 28 34, 34 42 L8 42 Z" fill="#0B0B0F" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round"/>
-    <path d="M40 14 C52 14, 56 38, 40 40 Z" fill="#C6FF3D"/>
-  </g>
-  <!-- COKKERS Italic Wordmark -->
-  <text x="256" y="302" text-anchor="middle" fill="#FFFFFF" font-family="Montserrat, Arial Black, sans-serif" font-weight="900" font-style="italic" font-size="76" letter-spacing="-2">COKKERS</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1254 1254">
+<rect width="1254" height="1254" fill="#0B0B0F"/>
+<path fill="#FFFFFF" d="M 299 196 C 240 160 275 59 357 88 L 738 213 Q 773 225 772 266 L 345 196 L 773 290 L 773 327 L 331 326 L 773 349 L 773 389 L 328 465 L 772 411 L 771 463 L 363 579 C 277 600 241 509 302 460 C 228 452 218 361 292 328 C 221 314 218 226 299 196 Z"/>
+<path fill="#FFFFFF" d="M 790 226 Q 843 215 846 274 L 846 401 Q 845 466 784 456 Q 795 341 790 226 Z"/>
+<path fill="#FFFFFF" d="M 863 238 C 1052 218 1061 462 862 444 Q 874 338 863 238 Z"/>
+<path fill="#FFFFFF" d="M 277 654 L 558 654 L 558 598 C 558 510 698 508 698 598 L 698 654 L 972 654 C 1058 654 1057 783 972 783 L 277 783 C 192 783 193 654 277 654 Z"/>
+<path fill="#C6FF3D" d="M 277 828 L 958 828 Q 1025 828 1025 895 L 1025 1090 C 1025 1195 863 1195 863 1090 L 863 959 L 277 959 C 190 959 190 828 277 828 Z"/>
 </svg>
