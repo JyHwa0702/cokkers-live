@@ -11,7 +11,7 @@
   <text y="-105" text-anchor="middle" fill="#c6ff3d" font-family="Arial,sans-serif" font-size="15" letter-spacing="6">BADMINTON CLUB</text>
   <g stroke="#e7eddc" stroke-width="5" fill="none"><ellipse cx="-33" cy="-32" rx="29" ry="42" transform="rotate(-32 -33 -32)"/><ellipse cx="33" cy="-32" rx="29" ry="42" transform="rotate(32 33 -32)"/><path d="m-10 4 43 68M10 4-43 68"/></g>
   <path d="M-174 27h348v70h-348z" fill="#c6ff3d"/>
-  <text y="76" text-anchor="middle" fill="#11231d" font-family="Arial,sans-serif" font-size="49" font-style="italic" font-weight="900" letter-spacing="-2">COKKERS</text>
+  <text y="76" text-anchor="middle" fill="#11231d" font-family="Arial,sans-serif" font-size="33" font-style="italic" font-weight="900" letter-spacing="-2">COKKERS PLAY</text>
   <text y="133" text-anchor="middle" fill="#e7eddc" font-family="Arial,sans-serif" font-size="16" letter-spacing="4">OWN THE COURT.</text>
  </g>
 </svg>
