@@ -1,8 +1,8 @@
 {
-  "version": "2.2.224",
-  "buildId": "dev-08b9904-20261204064439",
-  "sourceTree": "9ae6c246307ae9f3ca961de1b362770f36ae878a",
+  "version": "2.2.225",
+  "buildId": "dev-ce67218-20261204071122",
+  "sourceTree": "ac8770d90152e904e0dac1f7054fa5d4f8096fc9",
   "channel": "dev",
-  "commit": "08b9904",
-  "builtAt": "2026-12-04T06:44:39Z"
+  "commit": "ce67218",
+  "builtAt": "2026-12-04T07:11:22Z"
 }
