@@ -1,7 +1,9 @@
 const SCOPE = new URL(self.registration.scope);
-const CACHE_PREFIX = `cokkers-pwa:${SCOPE.pathname}:`;
-const CACHE_NAME = CACHE_PREFIX + 'v326';
-const BUILD_ASSETS = ["./assets/App-Ce5ntN8b.js","./assets/App-tm8ma9KF.css","./assets/PretendardVariable-CJuje-Rk.woff2","./assets/WorkoutRoster-BiUuWlfY.css","./assets/WorkoutRoster-DFD9jvt8.js","./assets/index-DAL1JUuH.css","./assets/index-q88-ZNE2.js","./assets/vendor-motion-d7LbcLiN.js","./assets/vendor-react-DNDOsJc4.js","./assets/vendor-supabase-34S9942t.js","./assets/web-CtXN8itF.js"];
+// 이전 앱의 업데이트 버튼이 구형 접두어의 캐시를 모두 지워도 활성 앱 셸을 보존한다.
+const LEGACY_CACHE_PREFIX = `cokkers-pwa:${SCOPE.pathname}:`;
+const CACHE_PREFIX = `cokkers-app-shell:${SCOPE.pathname}:`;
+const CACHE_NAME = CACHE_PREFIX + 'v327';
+const BUILD_ASSETS = ["./assets/App-DDmnmWN6.js","./assets/App-tm8ma9KF.css","./assets/PretendardVariable-CJuje-Rk.woff2","./assets/WorkoutRoster-BiUuWlfY.css","./assets/WorkoutRoster-DZ97vyeq.js","./assets/index-CAMRULH-.css","./assets/index-Dz4T3v7n.js","./assets/vendor-motion-d7LbcLiN.js","./assets/vendor-react-DNDOsJc4.js","./assets/vendor-supabase-34S9942t.js","./assets/web-CajSGecc.js"];
 const IMMUTABLE = new Set(BUILD_ASSETS.map(path => new URL(path, SCOPE).href));
 const PRECACHE_URLS = [
   './index.html',
@@ -25,7 +27,8 @@ self.addEventListener('install', (event) => {
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys().then((keys) =>
-      Promise.all(keys.filter((k) => k.startsWith(CACHE_PREFIX) && k !== CACHE_NAME).map((k) => caches.delete(k)))
+      Promise.all(keys.filter(k => k !== CACHE_NAME && (k.startsWith(CACHE_PREFIX) || k.startsWith(LEGACY_CACHE_PREFIX)))
+        .map(k => caches.delete(k)))
     )
   );
   event.waitUntil(self.clients.claim());
