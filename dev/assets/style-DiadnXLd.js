@@ -1,0 +1,1 @@
+import{q as o}from"./index-DOAUhrnT.js";import{j as r}from"./vendor-motion-j2wo--51.js";import t from"./Quiz-Dm2TQOr0.js";import"./vendor-react-BjeGa5IQ.js";o(document.getElementById("root")).render(r.jsx(t,{}));
